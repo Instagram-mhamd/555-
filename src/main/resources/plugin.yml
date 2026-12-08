@@ -1,0 +1,26 @@
+name: KiroHardcoreCore
+version: 1.0.0
+main: com.kiro.hardcore.KiroHardcoreCore
+api-version: '1.21'
+author: Abdulrahman
+description: Complete GUI-driven Hardcore SMP Core plugin for KIRO HARDCORE.
+
+commands:
+  admin:
+    description: Open the KIRO HARDCORE Admin Control Panel GUI.
+    usage: /admin
+  ranks:
+    description: Open the Rank Management GUI.
+    usage: /ranks
+  worlds:
+    description: Open the Three Worlds Control GUI.
+    usage: /worlds
+  spawn:
+    description: Open the Spawn Protection Control GUI.
+    usage: /spawn
+  deathbans:
+    description: Open the Deathbans Management GUI.
+    usage: /deathbans
+  team:
+    description: Open the Team System GUI.
+    usage: /team

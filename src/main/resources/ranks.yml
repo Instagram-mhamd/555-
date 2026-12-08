@@ -1,0 +1,2 @@
+# Player Ranks Storage (UUID: OWNER | ADMIN | VIP | MEMBER)
+players: {}
